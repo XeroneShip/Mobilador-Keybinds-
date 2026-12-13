@@ -68,7 +68,7 @@ static GJBaseGameLayer* activeGame() {
 }
 
 class $modify(MKDispatcher, cocos2d::CCKeyboardDispatcher) {
-    bool dispatchKeyboardMSG(enumKeyCodes key, bool down, bool repeat) {
+    bool dispatchKeyboardMSG(enumKeyCodes key, bool down, bool repeat, double timestamp) {
         if (auto game = activeGame()) {
             auto j1 = settingKey("jump-p1");
             auto j2 = settingKey("jump-p2");
@@ -87,9 +87,9 @@ class $modify(MKDispatcher, cocos2d::CCKeyboardDispatcher) {
         auto remaps = loadRemaps();
         auto it = remaps.find(key);
         if (it != remaps.end()) {
-            return CCKeyboardDispatcher::dispatchKeyboardMSG(it->second, down, repeat);
+            return CCKeyboardDispatcher::dispatchKeyboardMSG(it->second, down, repeat, timestamp);
         }
-        return CCKeyboardDispatcher::dispatchKeyboardMSG(key, down, repeat);
+        return CCKeyboardDispatcher::dispatchKeyboardMSG(key, down, repeat, timestamp);
     }
 };
 
