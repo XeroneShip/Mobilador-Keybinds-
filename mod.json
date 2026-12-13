@@ -1,5 +1,5 @@
 {
-  "geode": "4.0.0",
+  "geode": "6.0.0",
   "gd": { "win": "*", "android": "*" },
   "id": "mobilador.mobilador-keybinds",
   "name": "Mobilador Keybinds",
