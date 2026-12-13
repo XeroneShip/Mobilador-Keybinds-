@@ -1,0 +1,16 @@
+{
+  "geode": "4.0.0",
+  "gd": { "win": "*", "android": "*" },
+  "id": "mobilador.mobilador-keybinds",
+  "name": "Mobilador Keybinds",
+  "version": "v1.0.0",
+  "developer": "Mobilador",
+  "description": "Fully custom keybinds for playing, practice mode and the editor.",
+  "settings": {
+    "jump-p1": { "type": "string", "name": "Jump (Player 1)", "description": "Key name, e.g. A, Space, LShift. Leave empty to disable.", "default": "" },
+    "jump-p2": { "type": "string", "name": "Jump (Player 2)", "description": "Key name for Player 2 jump. Leave empty to disable.", "default": "" },
+    "block-default-jump": { "type": "bool", "name": "Block default jump keys", "description": "Stops Space / Up / W from jumping while your custom jump key is set.", "default": false },
+    "mouse-jump": { "type": "string", "name": "Extra mouse jump button", "description": "none, middle, right, x1, x2 (Windows only).", "default": "none" },
+    "remaps": { "type": "string", "name": "Key remaps (everything else)", "description": "Comma list of NewKey>DefaultKey. Example: Q>Z,E>X,R>P", "default": "" }
+  }
+}
